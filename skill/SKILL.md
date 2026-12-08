@@ -41,11 +41,7 @@ The ONLY style source is this URL. Never invent styles.
 
 https://raw.githubusercontent.com/mostafahakem60/video-scene-templates/main/index.html
 
-How to fetch it: that repository is private, so an unauthenticated fetch returns 404. Use the GitHub token:
-
-    curl -sL -H "Authorization: Bearer $GITHUB_TOKEN" \
-         -H "Accept: application/vnd.github.raw" \
-         https://api.github.com/repos/mostafahakem60/video-scene-templates/contents/index.html
+Fetch this URL in full as a normal public raw URL.
 
 What you get is the Scene Templates Collection: 20 animated scene templates on one page, with GSAP 3.12.5 and the Cairo and Tajawal fonts vendored inside the repo, so the page itself needs no network once fetched.
 

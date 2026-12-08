@@ -87,12 +87,12 @@ vendor/gsap/gsap.min.js    GSAP 3.12.5
 
 ## المكتبات المضمّنة وجايه منين
 
-- **GSAP 3.12.5**: الملف اللي الصفحة الأصلية كانت بتحمّله من cdnjs، اتحمّل ونُسخ زي ما هو (72,214 بايت) في `vendor/gsap/gsap.min.js`:
+- **GSAP 3.12.5**: الملف اللي الصفحة بتحمّله من cdnjs، اتحمّل ونُسخ زي ما هو (72,214 بايت) في `vendor/gsap/gsap.min.js`:
   `https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js`
 - **Cairo وTajawal**: ملفات `woff2` من جوجل فونتس، اتحمّلت من الروابط اللي `https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Tajawal:wght@500;800&display=swap` بيرجّعها، واتحفظت في `vendor/fonts/` بعد ما مساراتها في الـCSS بقت محلية.
 
 مفيش أي حاجة تانية بتتحمّل من النت.
 
-## المصدر
+## عن الصفحة
 
-الصفحة دي مأخوذة من: https://x5db.x5coder.dev/2913927945807370/raw?x=3
+الصفحة دي مجموعة من 20 مشهد متحرك جاهزين في ملف `index.html` واحد.
